@@ -1,6 +1,6 @@
 ### Hi, I'm Cristiano <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30" >
 
-I’m a Software Engineer. Currently I'm improving as a Full Stack developer at [**Rocketseat**](https://github.com/rocketseat-education). 🚀
+I’m a Software Developer. 🚀
 
 #### My current tools 
 📲 Front-end Mobile with React Native  
